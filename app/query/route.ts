@@ -16,9 +16,11 @@ async function listInvoices() {
 export async function GET() {
   try {
   	return Response.json(await listInvoices());
-  } catch (error) {
-  console.error('========== ERROR ==========');
+  }catch (error) {
+  console.error('====================');
   console.dir(error, { depth: null });
+  console.error('====================');
+
   throw error;
 }
 }
